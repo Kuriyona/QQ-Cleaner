@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QQ Cleaner</string>
+    <string name="status_normal">权限：普通应用（无法访问 Android/data）</string>
+    <string name="btn_shizuku">授权 Shizuku</string>
+    <string name="btn_refresh">刷新</string>
+    <string name="page_files_title">聊天文件清理</string>
+    <string name="page_files_subtitle">按时间清理 QQ 缓存与媒体</string>
+    <string name="filter_title">筛选</string>
+    <string name="filter_expand">展开筛选</string>
+    <string name="filter_collapse">收起筛选</string>
+    <string name="type_icon">文件类型</string>
+    <string name="filter_format">格式</string>
+    <string name="filter_time_known">时间已知</string>
+    <string name="filter_time">时间筛选</string>
+    <string name="known_all">全部</string>
+    <string name="known_only">仅已知</string>
+    <string name="unknown_only">仅未知</string>
+    <string name="btn_delete_filtered">删除筛选结果</string>
+    <string name="empty_list">没有找到可显示的聊天文件</string>
+    <string name="need_privilege">QQ 聊天文件需要 Shizuku 权限才能读取。请授权后刷新。</string>
+    <string name="delete_confirm_title">确认删除</string>
+    <string name="delete_confirm_msg">将删除当前筛选结果中的 %1$d 个文件，共 %2$s。\n\nShizuku 模式会先强制停止 QQ。此操作不可撤销。</string>
+    <string name="delete_confirm_unknown">其中 %1$d 个文件时间未知。</string>
+    <string name="delete_final_title">再次确认</string>
+    <string name="delete_final_msg">确定删除 %1$d 个文件，共 %2$s？\n\n此操作不可恢复。</string>
+    <string name="delete_continue">继续</string>
+    <string name="delete_final">确认删除</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+</resources>

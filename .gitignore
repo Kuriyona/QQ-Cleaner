@@ -1,0 +1,10 @@
+build/
+.research/
+test/
+*.apk
+ks.jks
+local.properties
+libs/*.aar
+libs/*-sources.jar
+libs/classes.jar
+*.idsig
